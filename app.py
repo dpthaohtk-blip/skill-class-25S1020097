@@ -7,7 +7,12 @@ lop = [
 def dang_ky(ma_lop, ma_sv):
 pass
 def xem_lop():
-pass
+    for thong_tin_lop in lop:
+        so_da_dang_ky = len(thong_tin_lop["ds_sv"])
+        print(
+            f'{thong_tin_lop["ma"]} - {thong_tin_lop["ten"]} - '
+            f'{so_da_dang_ky}/{thong_tin_lop["si_so"]}'
+        )
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
 pass
 if __name__ == "__main__":
