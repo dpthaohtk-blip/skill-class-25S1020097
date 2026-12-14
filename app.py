@@ -9,6 +9,26 @@ pass
 def xem_lop():
 pass
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
-pass
+    thong_tin_cu = None
+    thong_tin_moi = None
+
+    for thong_tin_lop in lop:
+        if thong_tin_lop["ma"] == lop_cu:
+            thong_tin_cu = thong_tin_lop
+        if thong_tin_lop["ma"] == lop_moi:
+            thong_tin_moi = thong_tin_lop
+
+    if thong_tin_cu is None or thong_tin_moi is None:
+        return False
+
+    ds_cu = thong_tin_cu["ds_sv"]
+    ds_moi = thong_tin_moi["ds_sv"]
+
+    if ma_sv not in ds_cu:
+        return False
+
+    ds_cu.remove(ma_sv)
+    ds_moi.append(ma_sv)
+    return True
 if __name__ == "__main__":
 print("Đăng ký lớp kỹ năng")
