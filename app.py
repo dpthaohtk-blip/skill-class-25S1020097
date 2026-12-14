@@ -5,7 +5,11 @@ lop = [
 {"ma": "L03", "ten": "Thiết kế đồ họa", "si_so": 2, "ds_sv": []},
 ]
 def dang_ky(ma_lop, ma_sv):
-pass
+    for thong_tin_lop in lop:
+        if thong_tin_lop["ma"] == ma_lop:
+            thong_tin_lop["ds_sv"].append(ma_sv)
+            return True
+    return False
 def xem_lop():
 pass
 def chuyen_lop(ma_sv, lop_cu, lop_moi):
