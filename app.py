@@ -7,7 +7,10 @@ lop = [
 def dang_ky(ma_lop, ma_sv):
     for thong_tin_lop in lop:
         if thong_tin_lop["ma"] == ma_lop:
-            thong_tin_lop["ds_sv"].append(ma_sv)
+            danh_sach = thong_tin_lop["ds_sv"]
+            if len(danh_sach) >= thong_tin_lop["si_so"] or ma_sv in danh_sach:
+                return False
+            danh_sach.append(ma_sv)
             return True
     return False
 def xem_lop():
