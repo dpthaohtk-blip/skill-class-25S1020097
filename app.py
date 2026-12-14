@@ -26,6 +26,8 @@ def chuyen_lop(ma_sv, lop_cu, lop_moi):
 
     if ma_sv not in ds_cu:
         return False
+    if len(ds_moi) >= thong_tin_moi["si_so"] or ma_sv in ds_moi:
+        return False    
 
     ds_cu.remove(ma_sv)
     ds_moi.append(ma_sv)
